@@ -50,4 +50,4 @@ to your own StudyAtrium server as part of authenticating the poll above:
 
 ## Source
 
-This app is open source (AGPL-3.0): <https://github.com/lukislp/studylife-tray>.
+This app is open source (AGPL-3.0): <https://github.com/lukislp/studyatrium-tray>.

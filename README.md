@@ -2,9 +2,9 @@
 
 (formerly StudyLife)
 
-[![CI](https://github.com/lukislp/studylife-tray/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studylife-tray/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/lukislp/studylife-tray?label=openssf+scorecard&style=flat)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studylife-tray) [![CodeQL](https://github.com/lukislp/studylife-tray/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studylife-tray/security/code-scanning)
-[![Release](https://img.shields.io/github/v/release/lukislp/studylife-tray)](https://github.com/lukislp/studylife-tray/releases)
-[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studylife-tray)](LICENSE)
+[![CI](https://github.com/lukislp/studyatrium-tray/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studyatrium-tray/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/lukislp/studyatrium-tray?label=openssf+scorecard&style=flat)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studyatrium-tray) [![CodeQL](https://github.com/lukislp/studyatrium-tray/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studyatrium-tray/security/code-scanning)
+[![Release](https://img.shields.io/github/v/release/lukislp/studyatrium-tray)](https://github.com/lukislp/studyatrium-tray/releases)
+[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studyatrium-tray)](LICENSE)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/)
 
 A Windows system tray app that shows your [StudyAtrium](https://github.com/lukislp/studylife)
@@ -34,7 +34,7 @@ something faster.
 
 The Tray app's StudyAtrium key can reach exactly two read-only endpoints: `GET /api/timerstate`
 and `GET /api/auth/whoami` (your numeric user id and the key's slot name, for diagnostics) -
-identical scope to [studylife-focusguard](https://github.com/lukislp/studylife-focus). The app
+identical scope to [studylife-focusguard](https://github.com/lukislp/studyatrium-focus). The app
 itself only ever calls `timerstate`. The key can't read your notes, sessions, courses, or
 settings, and it can't write anything. Your server enforces that limit, not this app. The timer
 state still shows when you are studying, so treat the key like a password: it is stored in
